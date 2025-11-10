@@ -1,0 +1,58 @@
+[
+ {
+  "Id": 1,
+  "Description": "Testing Go cli",
+  "Status": "done",
+  "CreatedAt": "2025-11-10T11:19:55.0544953+03:00",
+  "UpdatedAt": "2025-11-10T14:43:17.394961+03:00"
+ },
+ {
+  "Id": 2,
+  "Description": "updated task",
+  "Status": "todo",
+  "CreatedAt": "2025-11-10T11:20:11.3934276+03:00",
+  "UpdatedAt": "2025-11-10T14:10:07.9536354+03:00"
+ },
+ {
+  "Id": 4,
+  "Description": "New Task",
+  "Status": "todo",
+  "CreatedAt": "2025-11-10T14:22:33.1410738+03:00",
+  "UpdatedAt": "2025-11-10T14:22:33.1410738+03:00"
+ },
+ {
+  "Id": 4,
+  "Description": "Timelines",
+  "Status": "todo",
+  "CreatedAt": "2025-11-10T14:44:18.4347879+03:00",
+  "UpdatedAt": "2025-11-10T14:44:18.4347879+03:00"
+ },
+ {
+  "Id": 5,
+  "Description": "changed description",
+  "Status": "todo",
+  "CreatedAt": "2025-11-10T14:44:32.9234375+03:00",
+  "UpdatedAt": "2025-11-10T15:01:45.2088936+03:00"
+ },
+ {
+  "Id": 6,
+  "Description": "Upcomming events",
+  "Status": "todo",
+  "CreatedAt": "2025-11-10T14:44:49.5985547+03:00",
+  "UpdatedAt": "2025-11-10T14:44:49.5985547+03:00"
+ },
+ {
+  "Id": 7,
+  "Description": "Goal  vission mission",
+  "Status": "in-progress",
+  "CreatedAt": "2025-11-10T14:45:12.809502+03:00",
+  "UpdatedAt": "2025-11-10T15:02:51.885828+03:00"
+ },
+ {
+  "Id": 8,
+  "Description": "Adding Task",
+  "Status": "in-progress",
+  "CreatedAt": "2025-11-10T15:01:20.7744778+03:00",
+  "UpdatedAt": "2025-11-10T15:03:03.1442191+03:00"
+ }
+]
